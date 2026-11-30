@@ -1,7 +1,7 @@
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class Problem1 {
+public class Division {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int a, b, n, index;
